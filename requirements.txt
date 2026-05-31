@@ -1,0 +1,10 @@
+# PV forecasting stack (test1.py / preprocess.py)
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.3
+tqdm>=4.66
+# PyTorch: install the CUDA build matching your driver, e.g.:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch>=2.5
+# For filter_7_to_19.py (read Excel)
+openpyxl>=3.1
